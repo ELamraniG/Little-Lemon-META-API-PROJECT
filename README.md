@@ -8,6 +8,7 @@ Authentication uses Django tokens with Djoser.
 ## run
 
 ```bash
+cd backend
 python -m pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
